@@ -1,0 +1,30 @@
+# Laravel
+/vendor
+/node_modules
+/public/build
+/storage/*.key
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-data/
+mysql-data/
+
+# Logs
+*.log
+
+# Cache
+.phpunit.cache

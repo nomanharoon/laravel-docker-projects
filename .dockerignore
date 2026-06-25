@@ -1,0 +1,3 @@
+bootstrap/cache/*.php
+node_modules
+vendor
